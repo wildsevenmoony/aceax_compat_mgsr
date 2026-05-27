@@ -1,0 +1,2 @@
+#define COMPONENT mgsr
+#define COMPONENT_BEAUTIFIED MGSR

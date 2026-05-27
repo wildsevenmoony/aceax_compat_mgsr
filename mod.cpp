@@ -1,0 +1,11 @@
+name = "ACE3 Arsenal Extended - MGSR";
+author = "Moony";
+description = "ACE Arsenal Extended compatibility for MGSR.";
+logo = "aceax_compat_mgsr.paa";
+logoOver = "aceax_compat_mgsr.paa";
+picture = "aceax_compat_mgsr.paa";
+tooltip = "ACEAX Compat - MGSR";
+tooltipOwned = "ACEAX Compat - MGSR";
+overview = "Adds ACE Arsenal Extended category filters for MGSR gear.";
+hideName = 0;
+hidePicture = 0;
